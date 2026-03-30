@@ -22,6 +22,10 @@ mcp-internet-speed-test
 
 The Model Context Protocol (MCP) provides a standardized way for Large Language Models (LLMs) to interact with external tools and data sources. Think of it as the "USB-C for AI applications" - a common interface that allows AI systems to access real-world capabilities and information.
 
+## Hosted deployment
+
+A hosted deployment is available on [Fronteir AI](https://fronteir.ai/mcp/inventer-dev-mcp-internet-speed-test).
+
 ## Features
 
 - **Smart Incremental Testing**: Uses [SpeedOf.Me methodology](#speedofme-testing-methodology) with 8-second threshold for optimal accuracy
