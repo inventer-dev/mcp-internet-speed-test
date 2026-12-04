@@ -39,8 +39,21 @@ The Model Context Protocol (MCP) provides a standardized way for Large Language 
 
 ### Prerequisites
 
-- Python 3.12 or higher (required for async support)
+- Python 3.12 or higher
 - pip or [uv](https://github.com/astral-sh/uv) package manager
+
+### Platform compatibility
+
+The security update keeps `cryptography` 51.0.1 or newer. Native installs
+on Intel Macs and on Windows with 32-bit Python are no longer supported:
+the dependency no longer ships wheels for those targets. Do not downgrade
+`cryptography` to work around this.
+
+- **Windows:** on a 64-bit Windows system, use 64-bit Python 3.12 or newer.
+- **macOS:** use native arm64 Python on Apple Silicon, not an Intel build
+  running under Rosetta.
+- **Linux:** use a Python and OS architecture for which the dependencies
+  publish compatible wheels.
 
 ### Option 1: Install from PyPI with pip (Recommended)
 
@@ -92,7 +105,7 @@ uv run python -m mcp_internet_speed_test.main
 ### Dependencies
 
 The package automatically installs these dependencies:
-- `mcp[cli]>=1.25.0`: MCP server framework with CLI integration
+- `mcp[cli]>=1.27.2,<2`: MCP server framework with CLI integration
 - `httpx>=0.27.0`: Async HTTP client for speed tests
 
 
